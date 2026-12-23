@@ -1,0 +1,4 @@
+series,success_rate_percent
+vanilla_only,75.0
+entropy_only,70.3
+mixed,82.8

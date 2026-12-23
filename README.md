@@ -56,8 +56,8 @@ shared/
   vllm_client.py           vLLM chat completion client
 
 figures/
-  data/                    Raw data for Figures 3–4
-  scripts/                 Plotting scripts (Figure 3, 4, schematic, case figure, Appendix C)
+  data/                    Inputs for Figures 3–4 and supplementary KL and GRPO data
+  scripts/                 Figures 3–4, schematic, case studies, and gradient collection
 
 experiments/
   rl_selectivity/      GRPO-noskill vs GRPO-bonus
@@ -68,6 +68,13 @@ experiments/
   gradient_analysis/   Gradient peak distribution
   ood/                 PopQA OOD evaluation
 ```
+
+## Supplementary plotting data
+
+The KL and GRPO plotting scripts remain available in commit `32d27d1` under `figures/scripts/`. Their embedded values are preserved in two CSV files.
+
+- [GRPO training series](figures/data/grpo_training.csv) contains both training success rates as fractions for steps 1–50 and mean skill calls per episode for steps 1–40. Blank cells indicate missing observations. These training series are separate from the validation results in Table 7.
+- [KL legend values](figures/data/kl_legend.csv) contains the three success rates in percent as labeled in the original script. The corresponding KL curves remain in `figures/data/kl_rollout_*_curves.npy`.
 
 ## Evaluate
 
