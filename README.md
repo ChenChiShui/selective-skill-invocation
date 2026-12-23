@@ -57,7 +57,7 @@ shared/
 
 figures/
   data/                    Inputs for Figures 3–4 and supplementary KL and GRPO data
-  scripts/                 Figures 3–4, schematic, case studies, and gradient collection
+  scripts/                 Figures 3–4 and gradient collection
 
 experiments/
   rl_selectivity/      GRPO-noskill vs GRPO-bonus
